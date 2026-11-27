@@ -72,6 +72,11 @@
             android:name=".Message.tutorial.TutorialMessageActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Note.NoteFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Ayu_3TIF"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

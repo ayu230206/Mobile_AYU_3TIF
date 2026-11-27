@@ -1,7 +1,6 @@
 package com.example.ayu_3tif
 
 import android.os.Bundle
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -10,8 +9,8 @@ import androidx.fragment.app.Fragment
 import com.example.ayu_3tif.Home.HomeFragment
 import com.example.ayu_3tif.Message.MessageFragment
 import com.example.ayu_3tif.More.MoreFragment
+import com.example.ayu_3tif.Note.NoteFragment
 import com.example.ayu_3tif.databinding.ActivityBaseBinding
-import com.example.ayu_3tif.databinding.ActivityWebViewBinding
 
 class BaseActivity : AppCompatActivity() {
     private lateinit var binding: ActivityBaseBinding
@@ -38,6 +37,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 else ->false
